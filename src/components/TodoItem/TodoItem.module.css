@@ -1,0 +1,27 @@
+.todo {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	margin-bottom: 10px;
+}
+
+.checkbox {
+	margin-right: 10px;
+}
+
+.text {
+	flex-grow: 1;
+}
+
+.completed {
+	text-decoration: line-through;
+	color: gray;
+}
+
+.actions {
+	display: flex;
+	gap: 10px;
+}
